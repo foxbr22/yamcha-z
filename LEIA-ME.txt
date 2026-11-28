@@ -1,0 +1,21 @@
+YAMCHA Z: O UIVO DO LOBO
+Um fan game "E se...?" de Dragon Ball Z, sem fins lucrativos.
+Dragon Ball foi criado por Akira Toriyama.
+
+COMO JOGAR
+1. Extraia a pasta inteira (nao abra direto de dentro do .zip).
+2. De dois cliques em JOGAR.html.
+   O jogo abre no navegador (Chrome, Edge ou Firefox). Nao precisa de internet.
+
+CONTROLES
+- Mover: setas, WASD ou 8/4/6/2 do teclado numerico
+- Confirmar / interagir: Enter, Espaco ou 0 do numerico
+- Cancelar / voltar: Esc, X ou Del do numerico
+- Menu (itens, Sentir Ki, salvar): M, Tab ou Enter do numerico
+- Voar / pousar: F ou * do numerico
+- Elevar o Ki (voando): segure Shift ou - do numerico
+- Turbo (acelera tudo): + do numerico ou T
+- Voltar para antes da ultima interacao: Ctrl + R
+
+O progresso fica salvo no proprio navegador. Se mover a pasta de lugar
+ou trocar de navegador, o jogo comeca do zero.

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yamcha Z: O Uivo do Lobo</title>
+<style>
+/* latin-ext */
+@font-face {
+  font-family: 'Bangers';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Bangers-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Bangers';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Bangers-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Pixelify Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/PixelifySans-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Pixelify Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/PixelifySans-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Pixelify Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/PixelifySans-600-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Pixelify Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/PixelifySans-600-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Pixelify Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/PixelifySans-700-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Pixelify Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/PixelifySans-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+/* Layout: uma tela de jogo 16:9 centralizada sobre um fundo noturno; controles de toque abaixo em telas sensíveis ao toque. */
+:root{
+  --night:#0a0c1c;
+  --panel:#151a36;
+  --ink:#f6efdc;
+  --dim:#9aa3c7;
+  --orange:#ff8a1f;
+  --ki:#6fd6ff;
+  --f-display:'Bangers','Impact','Arial Black',sans-serif;
+  --f-body:'Pixelify Sans','Trebuchet MS',system-ui,sans-serif;
+  color-scheme:dark;
+}
+html,body{height:100%}
+body{background:var(--night);color:var(--ink);margin:0;overflow:hidden;font-family:var(--f-body);-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#wrap{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;box-sizing:border-box}
+#game{display:block;background:#000;border-radius:6px;box-shadow:0 0 0 2px #22285a,0 18px 50px rgba(0,0,0,.6);touch-action:none;outline:none}
+#game:focus-visible{box-shadow:0 0 0 3px var(--orange),0 18px 50px rgba(0,0,0,.6)}
+#touch[hidden]{display:none}
+#touch{display:flex;justify-content:space-between;align-items:center;width:100%;max-width:960px;gap:12px}
+#touch .pad{display:grid;grid-template-columns:repeat(3,48px);grid-template-rows:repeat(3,48px);gap:4px}
+#touch .btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;max-width:240px}
+#touch button{font-family:var(--f-display);font-size:18px;letter-spacing:.04em;color:var(--ink);background:var(--panel);border:2px solid #2c3470;border-radius:10px;min-width:48px;min-height:48px;padding:0 10px;touch-action:none}
+#touch button:active,#touch button.on{background:#2a3270;border-color:var(--orange)}
+#touch button.big{min-width:64px;min-height:64px;border-radius:50%;font-size:22px;background:#3a1d0a;border-color:var(--orange)}
+#touch .pad button{font-family:system-ui,sans-serif;font-size:18px}
+#touch .u{grid-column:2;grid-row:1}#touch .l{grid-column:1;grid-row:2}#touch .r{grid-column:3;grid-row:2}#touch .d{grid-column:2;grid-row:3}
+#loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--f-display);font-size:32px;letter-spacing:.06em;color:var(--orange);pointer-events:none}
+@media (prefers-reduced-motion: reduce){#game{box-shadow:none}}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540" tabindex="0" aria-label="Tela do jogo Yamcha Z"></canvas>
+  <div id="touch" hidden>
+    <div class="pad">
+      <button class="u" data-act="up" aria-label="Cima">▲</button>
+      <button class="l" data-act="left" aria-label="Esquerda">◀</button>
+      <button class="r" data-act="right" aria-label="Direita">▶</button>
+      <button class="d" data-act="down" aria-label="Baixo">▼</button>
+    </div>
+    <div class="btns">
+      <button data-act="menu">MENU</button>
+      <button data-act="fly">VOAR</button>
+      <button data-act="fast" aria-label="Turbo">»</button>
+      <button data-act="ki">KI</button>
+      <button data-act="back" class="big">B</button>
+      <button data-act="ok" class="big">A</button>
+    </div>
+  </div>
+</div>
+<div id="loading">Carregando…</div>
+<script src="js/core.js"></script>
+<script src="js/art.js"></script>
+<script src="js/figure.js"></script>
+<script src="js/scenery.js"></script>
+<script src="js/chars.js"></script>
+<script src="js/power.js"></script>
+<script src="js/art_manifest.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/battle_kk.js"></script>
+<script src="js/world.js"></script>
+<script src="js/systems.js"></script>
+<script src="js/story_api.js"></script>
+<script src="js/story_prologue.js"></script>
+<script src="js/story_r1.js"></script>
+<script src="js/story_r2.js"></script>
+<script src="js/story_shared.js"></script>
+<script src="js/story_r3.js"></script>
+<script src="js/explore.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
